@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-18",
   "meses": [
     {
       "id": "2025-03",
@@ -98,6 +98,13 @@
       "gerado_em": "2026-11-10",
       "n_fundos": 15,
       "n_ativos": 219
+    },
+    {
+      "id": "2026-05",
+      "label": "Maio 2026",
+      "gerado_em": "2026-12-18",
+      "n_fundos": 15,
+      "n_ativos": 215
     }
   ]
 }

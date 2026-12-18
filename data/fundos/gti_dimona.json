@@ -3068,6 +3068,245 @@
           "saiu": true
         }
       ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "ITSA4",
+          "tamanho": 0.098138,
+          "tamanho_anterior": 0.099985,
+          "variacao": -0.001847,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VALE3",
+          "tamanho": 0.091957,
+          "tamanho_anterior": 0.084905,
+          "variacao": 0.007052,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SUZB3",
+          "tamanho": 0.082697,
+          "tamanho_anterior": 0.080285,
+          "variacao": 0.002412,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SIMH3",
+          "tamanho": 0.066027,
+          "tamanho_anterior": 0.073325,
+          "variacao": -0.007297,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SLCE3",
+          "tamanho": 0.060369,
+          "tamanho_anterior": 0.060466,
+          "variacao": -0.000097,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "LOGG3",
+          "tamanho": 0.050335,
+          "tamanho_anterior": 0.042916,
+          "variacao": 0.007419,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TTEN3",
+          "tamanho": 0.047667,
+          "tamanho_anterior": 0.048747,
+          "variacao": -0.001081,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BLAU3",
+          "tamanho": 0.04593,
+          "tamanho_anterior": 0.037063,
+          "variacao": 0.008867,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BRST3",
+          "tamanho": 0.043552,
+          "tamanho_anterior": 0.040155,
+          "variacao": 0.003398,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "FIQE3",
+          "tamanho": 0.043423,
+          "tamanho_anterior": 0.042233,
+          "variacao": 0.00119,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SMTO3",
+          "tamanho": 0.042018,
+          "tamanho_anterior": 0.037904,
+          "variacao": 0.004114,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SMFT3",
+          "tamanho": 0.038278,
+          "tamanho_anterior": 0.03247,
+          "variacao": 0.005808,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "IRBR3",
+          "tamanho": 0.036197,
+          "tamanho_anterior": 0.033747,
+          "variacao": 0.00245,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SEER3",
+          "tamanho": 0.035536,
+          "tamanho_anterior": 0.035276,
+          "variacao": 0.00026,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "NATU3",
+          "tamanho": 0.034856,
+          "tamanho_anterior": 0,
+          "variacao": 0.034856,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "AZZA3",
+          "tamanho": 0.034654,
+          "tamanho_anterior": 0.031586,
+          "variacao": 0.003067,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MULT3",
+          "tamanho": 0.032948,
+          "tamanho_anterior": 0.03111,
+          "variacao": 0.001838,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VAMO3",
+          "tamanho": 0.028471,
+          "tamanho_anterior": 0.034391,
+          "variacao": -0.005919,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "RAPT4",
+          "tamanho": 0.021401,
+          "tamanho_anterior": 0.020745,
+          "variacao": 0.000656,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MRVE3",
+          "tamanho": 0.021274,
+          "tamanho_anterior": 0.021769,
+          "variacao": -0.000495,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TUPY3",
+          "tamanho": 0.020437,
+          "tamanho_anterior": 0.021282,
+          "variacao": -0.000845,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MATD3",
+          "tamanho": 0.019384,
+          "tamanho_anterior": 0.026349,
+          "variacao": -0.006965,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITUB4",
+          "tamanho": 0.018093,
+          "tamanho_anterior": 0.013182,
+          "variacao": 0.004911,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ALPK3",
+          "tamanho": 0.00941,
+          "tamanho_anterior": 0,
+          "variacao": 0.00941,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "TAEE11",
+          "tamanho": 0.002865,
+          "tamanho_anterior": 0,
+          "variacao": 0.002865,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "ITUB3",
+          "tamanho": 0.002414,
+          "tamanho_anterior": 0,
+          "variacao": 0.002414,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "ABEV3",
+          "tamanho": 0.00014,
+          "tamanho_anterior": 0.003897,
+          "variacao": -0.003757,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GGBR4",
+          "tamanho": 0,
+          "tamanho_anterior": 0.037725,
+          "variacao": -0.037725,
+          "novo": false,
+          "saiu": true
+        },
+        {
+          "codigo": "SAPR11",
+          "tamanho": 0,
+          "tamanho_anterior": 0.023427,
+          "variacao": -0.023427,
+          "novo": false,
+          "saiu": true
+        }
+      ]
     }
   ]
 }

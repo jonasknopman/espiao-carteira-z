@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-10",
+  "atualizado_em": "2026-12-18",
   "ativos": [
     {
       "codigo": "12301398 - Investimento no Exterior",
@@ -348,6 +348,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.009671,
+          "peso_total": 0.14506,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -490,6 +500,16 @@
           "peso_medio": 0.000429,
           "peso_total": 0.006433,
           "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 9e-06,
+          "peso_total": 0.00014,
+          "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
@@ -798,6 +818,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00568,
+          "peso_total": 0.085205,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -991,6 +1021,16 @@
           "peso_total": 0.054733,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003808,
+          "peso_total": 0.057117,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -1203,6 +1243,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000795,
+          "peso_total": 0.011924,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -1344,6 +1394,16 @@
           "n_fundos": 4,
           "peso_medio": 0.02091,
           "peso_total": 0.313655,
+          "n_aumentaram": 2,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.02091,
+          "peso_total": 0.313649,
           "n_aumentaram": 2,
           "n_reduziram": 2,
           "n_entraram": 0,
@@ -1583,6 +1643,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.003974,
+          "peso_total": 0.059615,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -1726,6 +1796,16 @@
           "peso_total": 0.035682,
           "n_aumentaram": 2,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.00272,
+          "peso_total": 0.040796,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -2213,6 +2293,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002275,
+          "peso_total": 0.03412,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -2358,6 +2448,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002693,
+          "peso_total": 0.0404,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -2499,6 +2599,16 @@
           "n_fundos": 3,
           "peso_medio": 0.009141,
           "peso_total": 0.13712,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.009264,
+          "peso_total": 0.138955,
           "n_aumentaram": 1,
           "n_reduziram": 2,
           "n_entraram": 0,
@@ -2843,6 +2953,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.003274,
+          "peso_total": 0.049103,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -2934,6 +3054,16 @@
           "n_fundos": 1,
           "peso_medio": 3e-06,
           "peso_total": 0.000048,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0,
+          "peso_total": 7e-06,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -3079,6 +3209,16 @@
           "n_fundos": 1,
           "peso_medio": 0.001711,
           "peso_total": 0.025671,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001466,
+          "peso_total": 0.021995,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -3383,6 +3523,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 8e-06,
+          "peso_total": 0.000121,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -3448,6 +3598,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.006994,
+          "peso_total": 0.104909,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -3503,6 +3663,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002117,
+          "peso_total": 0.031752,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -3553,6 +3723,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0,
+          "peso_total": 0,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -3578,6 +3758,31 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0,
+          "peso_total": 0,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        }
+      ]
+    },
+    {
+      "codigo": "AZUL18",
+      "historico": [
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 6e-06,
+          "peso_total": 0.000091,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -3591,6 +3796,16 @@
           "peso_total": 0.009951,
           "n_aumentaram": 0,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000473,
+          "peso_total": 0.007102,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -3700,6 +3915,46 @@
           "peso_medio": 0.000024,
           "peso_total": 0.000365,
           "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000026,
+          "peso_total": 0.000393,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        }
+      ]
+    },
+    {
+      "codigo": "AZUL97",
+      "historico": [
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 9e-06,
+          "peso_total": 0.000141,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        }
+      ]
+    },
+    {
+      "codigo": "AZUL99",
+      "historico": [
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 2e-06,
+          "peso_total": 0.000031,
+          "n_aumentaram": 0,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -3846,6 +4101,16 @@
           "peso_total": 0.103312,
           "n_aumentaram": 0,
           "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.007033,
+          "peso_total": 0.105496,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -4463,6 +4728,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003497,
+          "peso_total": 0.052455,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -4608,6 +4883,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.003224,
+          "peso_total": 0.048358,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -4749,6 +5034,16 @@
           "n_fundos": 2,
           "peso_medio": 0.006004,
           "peso_total": 0.090057,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.005134,
+          "peso_total": 0.077009,
           "n_aumentaram": 1,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -4898,6 +5193,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002291,
+          "peso_total": 0.034367,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -5041,6 +5346,16 @@
           "peso_total": 0.031943,
           "n_aumentaram": 1,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002271,
+          "peso_total": 0.034058,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -5278,6 +5593,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003817,
+          "peso_total": 0.057256,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -5453,6 +5778,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000564,
+          "peso_total": 0.008463,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -5504,6 +5839,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000018,
           "peso_total": 0.000275,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000018,
+          "peso_total": 0.000274,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -5601,6 +5946,16 @@
           "peso_total": 0.00254,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000173,
+          "peso_total": 0.002596,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -5746,6 +6101,16 @@
           "peso_total": 0.000522,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000036,
+          "peso_total": 0.000533,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -5904,6 +6269,16 @@
           "n_fundos": 2,
           "peso_medio": 0.006433,
           "peso_total": 0.096497,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.0079,
+          "peso_total": 0.118496,
           "n_aumentaram": 2,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -6106,6 +6481,16 @@
           "peso_total": 0.018079,
           "n_aumentaram": 0,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002762,
+          "peso_total": 0.041429,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -6608,6 +6993,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.004044,
+          "peso_total": 0.060655,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -6958,6 +7353,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 4e-06,
+          "peso_total": 0.000061,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -7099,6 +7504,16 @@
           "n_fundos": 2,
           "peso_medio": 0.002587,
           "peso_total": 0.038802,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002543,
+          "peso_total": 0.038139,
           "n_aumentaram": 0,
           "n_reduziram": 2,
           "n_entraram": 0,
@@ -7320,6 +7735,16 @@
           "peso_medio": 1e-06,
           "peso_total": 8e-06,
           "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 1e-05,
+          "peso_total": 0.000157,
+          "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -7581,6 +8006,16 @@
           "peso_total": 0.051333,
           "n_aumentaram": 1,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.00369,
+          "peso_total": 0.055355,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -7973,6 +8408,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00705,
+          "peso_total": 0.105755,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -8074,6 +8519,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000236,
           "peso_total": 0.003547,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000308,
+          "peso_total": 0.004615,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -8288,6 +8743,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000537,
+          "peso_total": 0.008054,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -8458,6 +8923,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000906,
+          "peso_total": 0.013586,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -8603,6 +9078,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001892,
+          "peso_total": 0.028378,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -8744,6 +9229,16 @@
           "n_fundos": 2,
           "peso_medio": 0.005202,
           "peso_total": 0.078035,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.005182,
+          "peso_total": 0.077732,
           "n_aumentaram": 1,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -9038,6 +9533,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000322,
+          "peso_total": 0.004831,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -9216,6 +9721,16 @@
           "peso_total": 0.050878,
           "n_aumentaram": 2,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002928,
+          "peso_total": 0.043919,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -9569,6 +10084,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000025,
           "peso_total": 0.000379,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000027,
+          "peso_total": 0.000401,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -9938,6 +10463,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001378,
+          "peso_total": 0.020668,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -10273,6 +10808,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001454,
+          "peso_total": 0.021816,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -10418,6 +10963,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.003344,
+          "peso_total": 0.050153,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -10561,6 +11116,16 @@
           "peso_total": 0.018479,
           "n_aumentaram": 0,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000055,
+          "peso_total": 0.000825,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -10818,6 +11383,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001921,
+          "peso_total": 0.028808,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -11058,6 +11633,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.003568,
+          "peso_total": 0.053525,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -11180,6 +11765,16 @@
           "peso_medio": 0.000011,
           "peso_total": 0.00016,
           "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000047,
+          "peso_total": 0.000706,
+          "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -11328,6 +11923,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00012,
+          "peso_total": 0.001798,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -11471,6 +12076,16 @@
           "peso_total": 0.042598,
           "n_aumentaram": 0,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000316,
+          "peso_total": 0.004733,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -11743,6 +12358,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001412,
+          "peso_total": 0.021183,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -11786,6 +12411,16 @@
           "peso_total": 0.013076,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001295,
+          "peso_total": 0.019425,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -12233,6 +12868,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000036,
+          "peso_total": 0.000543,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -12548,6 +13193,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000658,
+          "peso_total": 0.00987,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -12768,6 +13423,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000338,
+          "peso_total": 0.00507,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -12911,6 +13576,16 @@
           "peso_total": 0.142098,
           "n_aumentaram": 2,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.008987,
+          "peso_total": 0.1348,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -13178,6 +13853,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001337,
+          "peso_total": 0.020051,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -13290,6 +13975,16 @@
           "peso_medio": 1e-06,
           "peso_total": 0.000013,
           "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 3e-06,
+          "peso_total": 0.000051,
+          "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -13643,6 +14338,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002351,
+          "peso_total": 0.035268,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -13898,6 +14603,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.016577,
+          "peso_total": 0.248655,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -14041,6 +14756,16 @@
           "peso_total": 0.045752,
           "n_aumentaram": 2,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002906,
+          "peso_total": 0.043588,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -14378,6 +15103,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.009558,
+          "peso_total": 0.143365,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -14429,6 +15164,16 @@
           "n_fundos": 1,
           "peso_medio": 0.001049,
           "peso_total": 0.015735,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000963,
+          "peso_total": 0.014451,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -14578,6 +15323,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.022591,
+          "peso_total": 0.338865,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -14721,6 +15476,16 @@
           "peso_total": 0.021803,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001516,
+          "peso_total": 0.022739,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -15123,6 +15888,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000902,
+          "peso_total": 0.013527,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -15206,6 +15981,16 @@
           "peso_total": 0.005295,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000443,
+          "peso_total": 0.00664,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -15351,6 +16136,16 @@
           "peso_total": 0,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0,
+          "peso_total": 0,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -15563,6 +16358,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000098,
+          "peso_total": 0.001466,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -15705,6 +16510,16 @@
           "peso_medio": 0.010036,
           "peso_total": 0.150539,
           "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.00525,
+          "peso_total": 0.078745,
+          "n_aumentaram": 0,
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
@@ -15948,6 +16763,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002895,
+          "peso_total": 0.043423,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -16091,6 +16916,16 @@
           "peso_total": 0.059775,
           "n_aumentaram": 0,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.004091,
+          "peso_total": 0.061369,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -16333,6 +17168,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.022115,
+          "peso_total": 0.331722,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -16474,6 +17319,16 @@
           "n_fundos": 1,
           "peso_medio": 0.002599,
           "peso_total": 0.038989,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002891,
+          "peso_total": 0.043362,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -16843,6 +17698,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000255,
+          "peso_total": 0.003827,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -16986,6 +17851,16 @@
           "peso_total": 0.107204,
           "n_aumentaram": 0,
           "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.007324,
+          "peso_total": 0.109867,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -17148,6 +18023,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.013447,
+          "peso_total": 0.201699,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -17214,6 +18099,16 @@
           "n_fundos": 1,
           "peso_medio": 8e-06,
           "peso_total": 0.000126,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 9e-06,
+          "peso_total": 0.000131,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -17363,6 +18258,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.007299,
+          "peso_total": 0.109479,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -17504,6 +18409,16 @@
           "n_fundos": 1,
           "peso_medio": 0.004994,
           "peso_total": 0.074908,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.005073,
+          "peso_total": 0.076099,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -18003,6 +18918,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001029,
+          "peso_total": 0.015433,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -18268,6 +19193,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002556,
+          "peso_total": 0.038341,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -18381,6 +19316,16 @@
           "peso_total": 0.006198,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000513,
+          "peso_total": 0.00769,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -18524,6 +19469,16 @@
           "n_fundos": 1,
           "peso_medio": 0.002691,
           "peso_total": 0.040359,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002742,
+          "peso_total": 0.041134,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -18674,6 +19629,16 @@
           "n_fundos": 1,
           "peso_medio": 7e-06,
           "peso_total": 0.000098,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000103,
+          "peso_total": 0.001539,
           "n_aumentaram": 0,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -18913,6 +19878,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.00613,
+          "peso_total": 0.091951,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -19073,6 +20048,16 @@
           "n_reduziram": 3,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.010756,
+          "peso_total": 0.16134,
+          "n_aumentaram": 0,
+          "n_reduziram": 4,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -19215,6 +20200,16 @@
           "peso_medio": 0.003218,
           "peso_total": 0.048274,
           "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.005116,
+          "peso_total": 0.07674,
+          "n_aumentaram": 1,
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
@@ -19376,6 +20371,16 @@
           "peso_total": 0.087356,
           "n_aumentaram": 0,
           "n_reduziram": 4,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.005006,
+          "peso_total": 0.075096,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -19633,6 +20638,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.011478,
+          "peso_total": 0.172172,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -19776,6 +20791,16 @@
           "peso_total": 0.082274,
           "n_aumentaram": 2,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.005841,
+          "peso_total": 0.087619,
+          "n_aumentaram": 4,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -20198,6 +21223,16 @@
           "n_reduziram": 4,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.011588,
+          "peso_total": 0.173817,
+          "n_aumentaram": 1,
+          "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -20358,6 +21393,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000321,
+          "peso_total": 0.004812,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -20501,6 +21546,16 @@
           "peso_total": 0.248346,
           "n_aumentaram": 4,
           "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 7,
+          "peso_medio": 0.015988,
+          "peso_total": 0.239813,
+          "n_aumentaram": 5,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -20659,6 +21714,16 @@
           "n_fundos": 1,
           "peso_medio": 0.001369,
           "peso_total": 0.020531,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001277,
+          "peso_total": 0.01915,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -20908,6 +21973,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002075,
+          "peso_total": 0.031131,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -21068,6 +22143,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.003607,
+          "peso_total": 0.054102,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -21209,6 +22294,16 @@
           "n_fundos": 4,
           "peso_medio": 0.030357,
           "peso_total": 0.455358,
+          "n_aumentaram": 0,
+          "n_reduziram": 4,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.028084,
+          "peso_total": 0.421254,
           "n_aumentaram": 0,
           "n_reduziram": 4,
           "n_entraram": 0,
@@ -21371,6 +22466,16 @@
           "peso_total": 0.158645,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.011763,
+          "peso_total": 0.176449,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -21578,6 +22683,16 @@
           "n_reduziram": 3,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.009405,
+          "peso_total": 0.141074,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -21721,6 +22836,16 @@
           "peso_total": 0.540359,
           "n_aumentaram": 2,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.036078,
+          "peso_total": 0.541163,
+          "n_aumentaram": 3,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -22138,6 +23263,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 6,
+          "peso_medio": 0.015436,
+          "peso_total": 0.231541,
+          "n_aumentaram": 5,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -22283,6 +23418,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001054,
+          "peso_total": 0.015812,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -22393,6 +23538,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000018,
+          "peso_total": 0.000266,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -22405,6 +23560,16 @@
           "peso_medio": 4e-06,
           "peso_total": 0.000067,
           "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000024,
+          "peso_total": 0.000364,
+          "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -22661,6 +23826,16 @@
           "peso_total": 0.026948,
           "n_aumentaram": 0,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001841,
+          "peso_total": 0.027622,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -23028,6 +24203,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003179,
+          "peso_total": 0.047682,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -23141,6 +24326,16 @@
           "peso_total": 0.001939,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000131,
+          "peso_total": 0.001958,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -23299,6 +24494,16 @@
           "n_fundos": 4,
           "peso_medio": 0.010403,
           "peso_total": 0.156039,
+          "n_aumentaram": 1,
+          "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.009709,
+          "peso_total": 0.14564,
           "n_aumentaram": 1,
           "n_reduziram": 3,
           "n_entraram": 0,
@@ -23548,6 +24753,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000878,
+          "peso_total": 0.013169,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -23693,6 +24908,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.005106,
+          "peso_total": 0.076588,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -23834,6 +25059,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000553,
           "peso_total": 0.008291,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000622,
+          "peso_total": 0.009324,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -24198,6 +25433,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00125,
+          "peso_total": 0.018753,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -24453,6 +25698,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000212,
+          "peso_total": 0.003185,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -24576,6 +25831,16 @@
           "peso_total": 0.000996,
           "n_aumentaram": 1,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0,
+          "peso_total": 3e-06,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -24721,6 +25986,16 @@
           "peso_total": 0.137771,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.010871,
+          "peso_total": 0.163068,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -24963,6 +26238,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.004572,
+          "peso_total": 0.068574,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -25108,6 +26393,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001555,
+          "peso_total": 0.023327,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -25213,6 +26508,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002232,
+          "peso_total": 0.033473,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -25314,6 +26619,16 @@
           "n_fundos": 1,
           "peso_medio": 0,
           "peso_total": 3e-06,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00002,
+          "peso_total": 0.000295,
           "n_aumentaram": 0,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -25613,6 +26928,16 @@
           "n_reduziram": 3,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 5,
+          "peso_medio": 0.007732,
+          "peso_total": 0.115977,
+          "n_aumentaram": 1,
+          "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -25773,6 +27098,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002011,
+          "peso_total": 0.030161,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -25918,6 +27253,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000802,
+          "peso_total": 0.012029,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -26059,6 +27404,16 @@
           "n_fundos": 1,
           "peso_medio": 0.002725,
           "peso_total": 0.040872,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003092,
+          "peso_total": 0.046382,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -26398,6 +27753,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002381,
+          "peso_total": 0.035716,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -26648,6 +28013,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 5,
+          "peso_medio": 0.023171,
+          "peso_total": 0.347561,
+          "n_aumentaram": 5,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -26829,6 +28204,16 @@
           "n_fundos": 1,
           "peso_medio": 0.00069,
           "peso_total": 0.010352,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002332,
+          "peso_total": 0.034979,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -27313,6 +28698,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000043,
+          "peso_total": 0.00065,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -27773,6 +29168,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.004131,
+          "peso_total": 0.06197,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -27814,6 +29219,16 @@
           "n_fundos": 1,
           "peso_medio": 0.005643,
           "peso_total": 0.084652,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.005768,
+          "peso_total": 0.086515,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -28004,6 +29419,16 @@
           "n_fundos": 2,
           "peso_medio": 0.014272,
           "peso_total": 0.214074,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.014733,
+          "peso_total": 0.220989,
           "n_aumentaram": 2,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -28213,6 +29638,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000567,
+          "peso_total": 0.008511,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -28358,6 +29793,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.013079,
+          "peso_total": 0.196179,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -28458,6 +29903,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 5e-06,
+          "peso_total": 0.000068,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -28551,6 +30006,21 @@
           "peso_total": 0.000333,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        }
+      ]
+    },
+    {
+      "codigo": "PASS3",
+      "historico": [
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000102,
+          "peso_total": 0.001535,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -29088,6 +30558,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000075,
+          "peso_total": 0.001124,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -29231,6 +30711,16 @@
           "peso_total": 0.136317,
           "n_aumentaram": 1,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.00971,
+          "peso_total": 0.145649,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -29523,6 +31013,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00612,
+          "peso_total": 0.091802,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -29693,6 +31193,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.00993,
+          "peso_total": 0.148957,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -29755,6 +31265,16 @@
           "peso_medio": 0.000874,
           "peso_total": 0.013116,
           "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001018,
+          "peso_total": 0.015277,
+          "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -29903,6 +31423,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.003244,
+          "peso_total": 0.048666,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -30046,6 +31576,16 @@
           "peso_total": 0.013518,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001198,
+          "peso_total": 0.017975,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -30193,6 +31733,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.006168,
+          "peso_total": 0.09252,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -30336,6 +31886,16 @@
           "peso_total": 0.178525,
           "n_aumentaram": 3,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.012324,
+          "peso_total": 0.184853,
+          "n_aumentaram": 4,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -30488,6 +32048,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001048,
+          "peso_total": 0.015719,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -30631,6 +32201,16 @@
           "peso_total": 0.112898,
           "n_aumentaram": 2,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.006303,
+          "peso_total": 0.094548,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -30793,6 +32373,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.012218,
+          "peso_total": 0.183264,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -30949,6 +32539,16 @@
           "n_fundos": 2,
           "peso_medio": 0.005897,
           "peso_total": 0.088451,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.005722,
+          "peso_total": 0.085833,
           "n_aumentaram": 1,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -31368,6 +32968,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0,
+          "peso_total": 1e-06,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -31603,6 +33213,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 2e-06,
+          "peso_total": 0.000026,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -31753,6 +33373,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 2e-06,
+          "peso_total": 0.000024,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -31898,6 +33528,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.011906,
+          "peso_total": 0.178597,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -31921,6 +33561,16 @@
           "peso_total": 0.008621,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000659,
+          "peso_total": 0.009879,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -32044,6 +33694,16 @@
           "n_fundos": 1,
           "peso_medio": 0,
           "peso_total": 4e-06,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 1e-06,
+          "peso_total": 0.00002,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -32253,6 +33913,16 @@
           "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000061,
+          "peso_total": 0.000912,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -32396,6 +34066,16 @@
           "peso_total": 0.075645,
           "n_aumentaram": 2,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.005471,
+          "peso_total": 0.082071,
+          "n_aumentaram": 3,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -32661,6 +34341,16 @@
           "peso_total": 0.088845,
           "n_aumentaram": 1,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.006169,
+          "peso_total": 0.092542,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -33288,6 +34978,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.013203,
+          "peso_total": 0.19805,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -33893,6 +35593,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000011,
+          "peso_total": 0.000166,
+          "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -34036,6 +35746,16 @@
           "peso_total": 0.111893,
           "n_aumentaram": 1,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.007375,
+          "peso_total": 0.110618,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -34274,6 +35994,16 @@
           "n_fundos": 2,
           "peso_medio": 0.005805,
           "peso_total": 0.087076,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.00587,
+          "peso_total": 0.088045,
           "n_aumentaram": 2,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -34518,6 +36248,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.020609,
+          "peso_total": 0.309138,
+          "n_aumentaram": 1,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -34674,6 +36414,16 @@
           "n_fundos": 2,
           "peso_medio": 0.007825,
           "peso_total": 0.11738,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.011919,
+          "peso_total": 0.178787,
           "n_aumentaram": 1,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -34836,6 +36586,16 @@
           "peso_total": 0.171632,
           "n_aumentaram": 1,
           "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.012216,
+          "peso_total": 0.183237,
+          "n_aumentaram": 2,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -35093,6 +36853,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.008435,
+          "peso_total": 0.12653,
+          "n_aumentaram": 2,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -35251,6 +37021,16 @@
           "peso_total": 0.103537,
           "n_aumentaram": 0,
           "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 3,
+          "peso_medio": 0.006143,
+          "peso_total": 0.092148,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -36028,6 +37808,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.004541,
+          "peso_total": 0.068109,
+          "n_aumentaram": 2,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -36171,6 +37961,16 @@
           "peso_total": 0.372216,
           "n_aumentaram": 4,
           "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 6,
+          "peso_medio": 0.025539,
+          "peso_total": 0.383087,
+          "n_aumentaram": 5,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -36458,6 +38258,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002273,
+          "peso_total": 0.03409,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -36608,6 +38418,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000361,
+          "peso_total": 0.005415,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -36749,6 +38569,16 @@
           "n_fundos": 1,
           "peso_medio": 0.001259,
           "peso_total": 0.018884,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001392,
+          "peso_total": 0.020876,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -36898,6 +38728,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000351,
+          "peso_total": 0.005269,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -37041,6 +38881,16 @@
           "peso_total": 0.000317,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000024,
+          "peso_total": 0.000354,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -37188,6 +39038,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003575,
+          "peso_total": 0.053623,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -37319,6 +39179,16 @@
           "n_fundos": 1,
           "peso_medio": 0.00024,
           "peso_total": 0.003603,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000329,
+          "peso_total": 0.004937,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -37466,6 +39336,16 @@
           "peso_total": 0.102937,
           "n_aumentaram": 1,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.0063,
+          "peso_total": 0.094499,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -37624,6 +39504,16 @@
           "n_fundos": 2,
           "peso_medio": 0.001493,
           "peso_total": 0.0224,
+          "n_aumentaram": 0,
+          "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.001368,
+          "peso_total": 0.020524,
           "n_aumentaram": 0,
           "n_reduziram": 2,
           "n_entraram": 0,
@@ -37963,6 +39853,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002345,
+          "peso_total": 0.03517,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -38123,6 +40023,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003414,
+          "peso_total": 0.051212,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -38209,6 +40119,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000299,
           "peso_total": 0.004481,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000324,
+          "peso_total": 0.004866,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -38304,6 +40224,16 @@
           "n_fundos": 1,
           "peso_medio": 0.001931,
           "peso_total": 0.02897,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002097,
+          "peso_total": 0.031459,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -38453,6 +40383,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 5,
+          "peso_medio": 0.025005,
+          "peso_total": 0.375068,
+          "n_aumentaram": 1,
+          "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -38465,6 +40405,16 @@
           "peso_medio": 0.000014,
           "peso_total": 0.000206,
           "n_aumentaram": 0,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000015,
+          "peso_total": 0.000222,
+          "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
@@ -38613,6 +40563,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 6,
+          "peso_medio": 0.01634,
+          "peso_total": 0.245099,
+          "n_aumentaram": 2,
+          "n_reduziram": 4,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -38754,6 +40714,16 @@
           "n_fundos": 1,
           "peso_medio": 0.005293,
           "peso_total": 0.079393,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.004337,
+          "peso_total": 0.065054,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -39063,6 +41033,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.016761,
+          "peso_total": 0.251417,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -39204,6 +41184,16 @@
           "n_fundos": 1,
           "peso_medio": 0.001799,
           "peso_total": 0.026988,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002014,
+          "peso_total": 0.030217,
           "n_aumentaram": 1,
           "n_reduziram": 0,
           "n_entraram": 0,
@@ -39351,6 +41341,16 @@
           "peso_total": 0.017842,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001612,
+          "peso_total": 0.024185,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -39838,6 +41838,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000151,
+          "peso_total": 0.002267,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -39951,6 +41961,16 @@
           "peso_total": 9e-06,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 1e-06,
+          "peso_total": 9e-06,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -40173,6 +42193,16 @@
           "n_reduziram": 3,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 5,
+          "peso_medio": 0.020207,
+          "peso_total": 0.303112,
+          "n_aumentaram": 5,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -40333,6 +42363,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.004755,
+          "peso_total": 0.071319,
+          "n_aumentaram": 1,
+          "n_reduziram": 3,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -40451,6 +42491,16 @@
           "peso_total": 0.006585,
           "n_aumentaram": 1,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000403,
+          "peso_total": 0.006051,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -40596,6 +42646,16 @@
           "peso_total": 0.036482,
           "n_aumentaram": 2,
           "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.002057,
+          "peso_total": 0.030852,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -40756,6 +42816,16 @@
           "peso_total": 0.022792,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001545,
+          "peso_total": 0.023178,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -40998,6 +43068,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.000597,
+          "peso_total": 0.008952,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -41139,6 +43219,16 @@
           "n_fundos": 2,
           "peso_medio": 0.002722,
           "peso_total": 0.040827,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.002523,
+          "peso_total": 0.037846,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -41288,6 +43378,16 @@
           "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.005093,
+          "peso_total": 0.076402,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -41429,6 +43529,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000796,
           "peso_total": 0.011942,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000776,
+          "peso_total": 0.011635,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -41943,6 +44053,16 @@
           "n_reduziram": 3,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 4,
+          "peso_medio": 0.006924,
+          "peso_total": 0.103864,
+          "n_aumentaram": 3,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -42208,6 +44328,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.00002,
+          "peso_total": 0.000295,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -42249,6 +44379,16 @@
           "n_fundos": 1,
           "peso_medio": 0.000509,
           "peso_total": 0.00764,
+          "n_aumentaram": 0,
+          "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.000431,
+          "peso_total": 0.006459,
           "n_aumentaram": 0,
           "n_reduziram": 1,
           "n_entraram": 0,
@@ -42506,6 +44646,16 @@
           "peso_total": 0.080135,
           "n_aumentaram": 0,
           "n_reduziram": 2,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 2,
+          "peso_medio": 0.005418,
+          "peso_total": 0.081266,
+          "n_aumentaram": 1,
+          "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
         }
@@ -42818,6 +44968,16 @@
           "n_reduziram": 1,
           "n_entraram": 0,
           "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.003234,
+          "peso_total": 0.048513,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
+          "n_entraram": 0,
+          "n_sairam": 0
         }
       ]
     },
@@ -43081,6 +45241,16 @@
           "peso_total": 0.025945,
           "n_aumentaram": 0,
           "n_reduziram": 1,
+          "n_entraram": 0,
+          "n_sairam": 0
+        },
+        {
+          "mes_id": "2026-05",
+          "n_fundos": 1,
+          "peso_medio": 0.001753,
+          "peso_total": 0.026294,
+          "n_aumentaram": 1,
+          "n_reduziram": 0,
           "n_entraram": 0,
           "n_sairam": 0
         }

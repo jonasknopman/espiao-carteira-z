@@ -1364,6 +1364,117 @@
           "saiu": false
         }
       ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "UGPA3",
+          "tamanho": 0.251417,
+          "tamanho_anterior": 0.292082,
+          "variacao": -0.040665,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "KLBN11",
+          "tamanho": 0.176449,
+          "tamanho_anterior": 0.158645,
+          "variacao": 0.017804,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ALOS3",
+          "tamanho": 0.171148,
+          "tamanho_anterior": 0.165093,
+          "variacao": 0.006055,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GMAT3",
+          "tamanho": 0.145482,
+          "tamanho_anterior": 0.129888,
+          "variacao": 0.015594,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "RAIL3",
+          "tamanho": 0.097087,
+          "tamanho_anterior": 0.10055,
+          "variacao": -0.003462,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "FLRY3",
+          "tamanho": 0.061369,
+          "tamanho_anterior": 0.059465,
+          "variacao": 0.001904,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VULC3",
+          "tamanho": 0.038738,
+          "tamanho_anterior": 0.035741,
+          "variacao": 0.002997,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "CSMG3",
+          "tamanho": 0.02188,
+          "tamanho_anterior": 0,
+          "variacao": 0.02188,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "GOAU4",
+          "tamanho": 0.013267,
+          "tamanho_anterior": 0.014099,
+          "variacao": -0.000832,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VIVA3",
+          "tamanho": 0.008905,
+          "tamanho_anterior": 0,
+          "variacao": 0.008905,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "GGBR4",
+          "tamanho": 0.003827,
+          "tamanho_anterior": 0.031374,
+          "variacao": -0.027547,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "HBSA3",
+          "tamanho": 0.001539,
+          "tamanho_anterior": 0,
+          "variacao": 0.001539,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "MYPK3",
+          "tamanho": 0.001118,
+          "tamanho_anterior": 0.001082,
+          "variacao": 0.000037,
+          "novo": false,
+          "saiu": false
+        }
+      ]
     }
   ]
 }

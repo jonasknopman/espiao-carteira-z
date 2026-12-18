@@ -2692,6 +2692,197 @@
           "saiu": true
         }
       ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "ENEV3",
+          "tamanho": 0.213686,
+          "tamanho_anterior": 0.21936,
+          "variacao": -0.005674,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ORVR3",
+          "tamanho": 0.115248,
+          "tamanho_anterior": 0.167161,
+          "variacao": -0.051913,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "OPCT3",
+          "tamanho": 0.097557,
+          "tamanho_anterior": 0.091276,
+          "variacao": 0.006281,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GGPS3",
+          "tamanho": 0.053837,
+          "tamanho_anterior": 0.044848,
+          "variacao": 0.008989,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TEND3",
+          "tamanho": 0.053623,
+          "tamanho_anterior": 0.029245,
+          "variacao": 0.024378,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "RAIL3",
+          "tamanho": 0.049178,
+          "tamanho_anterior": 0.040309,
+          "variacao": 0.008869,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "INTB3",
+          "tamanho": 0.048526,
+          "tamanho_anterior": 0.058762,
+          "variacao": -0.010236,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "XPBR31",
+          "tamanho": 0.048513,
+          "tamanho_anterior": 0.04015,
+          "variacao": 0.008363,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TTEN3",
+          "tamanho": 0.046569,
+          "tamanho_anterior": 0.048386,
+          "variacao": -0.001817,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "FUNDO OFF - Investimento no Exterior",
+          "tamanho": 0.043362,
+          "tamanho_anterior": 0.038989,
+          "variacao": 0.004372,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SUZB3",
+          "tamanho": 0.037891,
+          "tamanho_anterior": 0.0381,
+          "variacao": -0.000209,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "PLPL3",
+          "tamanho": 0.035003,
+          "tamanho_anterior": 0.03874,
+          "variacao": -0.003737,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "STOC34",
+          "tamanho": 0.033556,
+          "tamanho_anterior": 0.015653,
+          "variacao": 0.017903,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "INBR32",
+          "tamanho": 0.032058,
+          "tamanho_anterior": 0.019359,
+          "variacao": 0.0127,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "PRIO3",
+          "tamanho": 0.027942,
+          "tamanho_anterior": 0.031568,
+          "variacao": -0.003625,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "IGTI11",
+          "tamanho": 0.013665,
+          "tamanho_anterior": 0.013955,
+          "variacao": -0.00029,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ORVR11",
+          "tamanho": 0.008511,
+          "tamanho_anterior": 0.01027,
+          "variacao": -0.001759,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "WEST3",
+          "tamanho": 0.006459,
+          "tamanho_anterior": 0.00764,
+          "variacao": -0.001181,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "CASH3",
+          "tamanho": 0.000174,
+          "tamanho_anterior": 0,
+          "variacao": 0.000174,
+          "novo": true,
+          "saiu": false
+        },
+        {
+          "codigo": "ABCB4",
+          "tamanho": 0,
+          "tamanho_anterior": 0.024806,
+          "variacao": -0.024806,
+          "novo": false,
+          "saiu": true
+        },
+        {
+          "codigo": "ITSA4",
+          "tamanho": 0,
+          "tamanho_anterior": 0.047279,
+          "variacao": -0.047279,
+          "novo": false,
+          "saiu": true
+        },
+        {
+          "codigo": "ITUB4",
+          "tamanho": 0,
+          "tamanho_anterior": 0.000075,
+          "variacao": -0.000075,
+          "novo": false,
+          "saiu": true
+        },
+        {
+          "codigo": "APVA0",
+          "tamanho": 0,
+          "tamanho_anterior": 0.012788,
+          "variacao": -0.012788,
+          "novo": false,
+          "saiu": true
+        }
+      ]
     }
   ]
 }

@@ -2975,7 +2975,7 @@
           "codigo": "V - Investimento no Exterior",
           "tamanho": 9e-06,
           "tamanho_anterior": 9e-06,
-          "variacao": -0,
+          "variacao": 0,
           "novo": false,
           "saiu": false
         },
@@ -2992,6 +2992,221 @@
           "tamanho": 0,
           "tamanho_anterior": 5e-06,
           "variacao": -5e-06,
+          "novo": false,
+          "saiu": true
+        }
+      ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "IPIPGINT - Investimento no Exterior",
+          "tamanho": 0.172172,
+          "tamanho_anterior": 0.152751,
+          "variacao": 0.019422,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "EQTL3",
+          "tamanho": 0.09445,
+          "tamanho_anterior": 0.102624,
+          "variacao": -0.008175,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GOGL34",
+          "tamanho": 0.076099,
+          "tamanho_anterior": 0.074908,
+          "variacao": 0.001191,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "M1TA34",
+          "tamanho": 0.047682,
+          "tamanho_anterior": 0.044881,
+          "variacao": 0.002801,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MSFT34",
+          "tamanho": 0.046382,
+          "tamanho_anterior": 0.040872,
+          "variacao": 0.005511,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITUB4",
+          "tamanho": 0.04511,
+          "tamanho_anterior": 0.037741,
+          "variacao": 0.007369,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "AMZO34",
+          "tamanho": 0.0404,
+          "tamanho_anterior": 0.038497,
+          "variacao": 0.001904,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "T1DG34",
+          "tamanho": 0.03409,
+          "tamanho_anterior": 0.030576,
+          "variacao": 0.003514,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BPAC11",
+          "tamanho": 0.032774,
+          "tamanho_anterior": 0.0304,
+          "variacao": 0.002375,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TSMC34",
+          "tamanho": 0.031459,
+          "tamanho_anterior": 0.02897,
+          "variacao": 0.002489,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MSCD34",
+          "tamanho": 0.030161,
+          "tamanho_anterior": 0.029876,
+          "variacao": 0.000285,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GGPS3",
+          "tamanho": 0.029961,
+          "tamanho_anterior": 0.036624,
+          "variacao": -0.006663,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITSA4",
+          "tamanho": 0.026582,
+          "tamanho_anterior": 0.028346,
+          "variacao": -0.001764,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VISA34",
+          "tamanho": 0.023178,
+          "tamanho_anterior": 0.022792,
+          "variacao": 0.000387,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "RDOR3",
+          "tamanho": 0.019026,
+          "tamanho_anterior": 0.016644,
+          "variacao": 0.002383,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ENGI11",
+          "tamanho": 0.014206,
+          "tamanho_anterior": 0.015473,
+          "variacao": -0.001266,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MSFT - Investimento no Exterior",
+          "tamanho": 0.012029,
+          "tamanho_anterior": 0.0106,
+          "variacao": 0.001429,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "F2IC34",
+          "tamanho": 0.00664,
+          "tamanho_anterior": 0.005295,
+          "variacao": 0.001345,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TSM - Investimento no Exterior",
+          "tamanho": 0.004866,
+          "tamanho_anterior": 0.004481,
+          "variacao": 0.000385,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BKNG - Investimento no Exterior",
+          "tamanho": 0.002596,
+          "tamanho_anterior": 0.00254,
+          "variacao": 0.000056,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "USTI - Investimento no Exterior",
+          "tamanho": 0.002267,
+          "tamanho_anterior": 0.002199,
+          "variacao": 0.000068,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MA - Investimento no Exterior",
+          "tamanho": 0.001958,
+          "tamanho_anterior": 0.001939,
+          "variacao": 0.000018,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BKNG34",
+          "tamanho": 0.000533,
+          "tamanho_anterior": 0.000522,
+          "variacao": 0.000012,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TDG - Investimento no Exterior",
+          "tamanho": 0.000354,
+          "tamanho_anterior": 0.000317,
+          "variacao": 0.000036,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "V - Investimento no Exterior",
+          "tamanho": 9e-06,
+          "tamanho_anterior": 9e-06,
+          "variacao": 0,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITUB3",
+          "tamanho": 0,
+          "tamanho_anterior": 0.005126,
+          "variacao": -0.005126,
           "novo": false,
           "saiu": true
         }

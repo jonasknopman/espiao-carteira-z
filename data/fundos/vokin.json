@@ -2948,6 +2948,205 @@
           "saiu": true
         }
       ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "SUZB3",
+          "tamanho": 0.092675,
+          "tamanho_anterior": 0.09251,
+          "variacao": 0.000164,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MYPK3",
+          "tamanho": 0.084875,
+          "tamanho_anterior": 0.083778,
+          "variacao": 0.001097,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "PGMN3",
+          "tamanho": 0.081895,
+          "tamanho_anterior": 0.076927,
+          "variacao": 0.004968,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BLAU3",
+          "tamanho": 0.072566,
+          "tamanho_anterior": 0.059435,
+          "variacao": 0.013132,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BEEF3",
+          "tamanho": 0.057256,
+          "tamanho_anterior": 0.053086,
+          "variacao": 0.00417,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SEER3",
+          "tamanho": 0.052509,
+          "tamanho_anterior": 0.0518,
+          "variacao": 0.000709,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "HYPE3",
+          "tamanho": 0.049809,
+          "tamanho_anterior": 0.042256,
+          "variacao": 0.007553,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ASAI3",
+          "tamanho": 0.048567,
+          "tamanho_anterior": 0.064161,
+          "variacao": -0.015594,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "AZZA3",
+          "tamanho": 0.047548,
+          "tamanho_anterior": 0.046683,
+          "variacao": 0.000865,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "IGTI11",
+          "tamanho": 0.043308,
+          "tamanho_anterior": 0.046187,
+          "variacao": -0.002879,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITUB4",
+          "tamanho": 0.039113,
+          "tamanho_anterior": 0.037984,
+          "variacao": 0.001128,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "HAPV3",
+          "tamanho": 0.038112,
+          "tamanho_anterior": 0.033923,
+          "variacao": 0.004188,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "LOGG3",
+          "tamanho": 0.036588,
+          "tamanho_anterior": 0.036456,
+          "variacao": 0.000132,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "BBDC4",
+          "tamanho": 0.034367,
+          "tamanho_anterior": 0.028331,
+          "variacao": 0.006036,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GOAU4",
+          "tamanho": 0.034227,
+          "tamanho_anterior": 0.056934,
+          "variacao": -0.022707,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VULC3",
+          "tamanho": 0.030983,
+          "tamanho_anterior": 0.018754,
+          "variacao": 0.012229,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VAMO3",
+          "tamanho": 0.030894,
+          "tamanho_anterior": 0.038699,
+          "variacao": -0.007805,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "JSLG3",
+          "tamanho": 0.021778,
+          "tamanho_anterior": 0.022042,
+          "variacao": -0.000265,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VALE3",
+          "tamanho": 0.017979,
+          "tamanho_anterior": 0.015867,
+          "variacao": 0.002113,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MATD3",
+          "tamanho": 0.016161,
+          "tamanho_anterior": 0.01628,
+          "variacao": -0.000119,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "GMAT3",
+          "tamanho": 0.007631,
+          "tamanho_anterior": 0.012195,
+          "variacao": -0.004565,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TCSA3",
+          "tamanho": 0.005269,
+          "tamanho_anterior": 0.00529,
+          "variacao": -0.000021,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "CGRA4",
+          "tamanho": 0.004831,
+          "tamanho_anterior": 0.004156,
+          "variacao": 0.000675,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VAMO9",
+          "tamanho": 0,
+          "tamanho_anterior": 0.001279,
+          "variacao": -0.001279,
+          "novo": false,
+          "saiu": true
+        }
+      ]
     }
   ]
 }

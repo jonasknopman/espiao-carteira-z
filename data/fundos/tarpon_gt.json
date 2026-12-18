@@ -1452,6 +1452,85 @@
           "saiu": false
         }
       ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "FRAS3",
+          "tamanho": 0.331722,
+          "tamanho_anterior": 0.331305,
+          "variacao": 0.000417,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MILS3",
+          "tamanho": 0.163068,
+          "tamanho_anterior": 0.137771,
+          "variacao": 0.025297,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "LAVV3",
+          "tamanho": 0.109161,
+          "tamanho_anterior": 0.114042,
+          "variacao": -0.004881,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TGMA3",
+          "tamanho": 0.082583,
+          "tamanho_anterior": 0.088657,
+          "variacao": -0.006074,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ORVR3",
+          "tamanho": 0.080931,
+          "tamanho_anterior": 0.101116,
+          "variacao": -0.020185,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TRIS3",
+          "tamanho": 0.051212,
+          "tamanho_anterior": 0.057567,
+          "variacao": -0.006355,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "RAPT4",
+          "tamanho": 0.038737,
+          "tamanho_anterior": 0.037253,
+          "variacao": 0.001484,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "LOGN3",
+          "tamanho": 0.015812,
+          "tamanho_anterior": 0.016285,
+          "variacao": -0.000472,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "RAPT3",
+          "tamanho": 0.000803,
+          "tamanho_anterior": 0.000833,
+          "variacao": -0.00003,
+          "novo": false,
+          "saiu": false
+        }
+      ]
     }
   ]
 }

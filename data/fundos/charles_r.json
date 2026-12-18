@@ -1828,6 +1828,133 @@
           "saiu": true
         }
       ]
+    },
+    {
+      "mes_id": "2026-05",
+      "data_ref": "2026-05-31",
+      "data_ref_anterior": "2026-04-30",
+      "posicoes": [
+        {
+          "codigo": "MYPK3",
+          "tamanho": 0.145244,
+          "tamanho_anterior": 0.140877,
+          "variacao": 0.004367,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "DXCO3",
+          "tamanho": 0.130248,
+          "tamanho_anterior": 0.13715,
+          "variacao": -0.006903,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TUPY3",
+          "tamanho": 0.106372,
+          "tamanho_anterior": 0.115161,
+          "variacao": -0.008789,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ABCB4",
+          "tamanho": 0.096574,
+          "tamanho_anterior": 0.078708,
+          "variacao": 0.017866,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "OI US - Investimento no Exterior",
+          "tamanho": 0.086515,
+          "tamanho_anterior": 0.084652,
+          "variacao": 0.001863,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SLCE3",
+          "tamanho": 0.068988,
+          "tamanho_anterior": 0.059916,
+          "variacao": 0.009072,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "TX US - Investimento no Exterior",
+          "tamanho": 0.065054,
+          "tamanho_anterior": 0.079393,
+          "variacao": -0.014339,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "AGRO3",
+          "tamanho": 0.057117,
+          "tamanho_anterior": 0.054733,
+          "variacao": 0.002384,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "EUCA4",
+          "tamanho": 0.053805,
+          "tamanho_anterior": 0.053039,
+          "variacao": 0.000766,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "SMFT3",
+          "tamanho": 0.048769,
+          "tamanho_anterior": 0.046003,
+          "variacao": 0.002766,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "MATD3",
+          "tamanho": 0.044929,
+          "tamanho_anterior": 0.049101,
+          "variacao": -0.004173,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITSA4",
+          "tamanho": 0.014506,
+          "tamanho_anterior": 0.060253,
+          "variacao": -0.045746,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "ITUB4",
+          "tamanho": 0.007453,
+          "tamanho_anterior": 0.00331,
+          "variacao": 0.004143,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "VAPORES CI - Investimento no Exterior",
+          "tamanho": 0.006051,
+          "tamanho_anterior": 0.006585,
+          "variacao": -0.000534,
+          "novo": false,
+          "saiu": false
+        },
+        {
+          "codigo": "USIM5",
+          "tamanho": 0,
+          "tamanho_anterior": 0.017147,
+          "variacao": -0.017147,
+          "novo": false,
+          "saiu": true
+        }
+      ]
     }
   ]
 }
